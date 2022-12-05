@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 '''
 File Name: hw5_starter.py
 Started By: Emily Alfs-Votipka
@@ -62,8 +64,6 @@ def show_cart(cart):
       print("There is nothing is in your cart...")
     
         
-
-
 def add_to_cart(item,cart,inventory):
     """
     This function adds an item to the cart
